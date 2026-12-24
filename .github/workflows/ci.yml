@@ -71,6 +71,8 @@ jobs:
 
   deploy:
     needs: [backend, frontend]
+    # Pull requests are tested but only main is deployed.
+    if: github.event_name == 'push'
     runs-on: ubuntu-latest
     environment:
       name: github-pages

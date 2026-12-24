@@ -616,7 +616,7 @@ export default function App() {
                     onKeyDown={handleKey}
                     rows={1}
                     aria-autocomplete="list"
-                    aria-expanded={suggestions.length > 0}
+                    aria-label="Message"
                     disabled={isStreaming}
                   />
                   <div className="input-right">
@@ -627,6 +627,7 @@ export default function App() {
                     )}
                     <button
                       className="send-btn"
+                      aria-label="Send message"
                       onClick={() => sendMessage()}
                       disabled={!input.trim() || loading || isStreaming || overLimit}
                     >
