@@ -112,7 +112,7 @@ body {
   margin-bottom: 2px;
 }
 .nav-item:hover { background: var(--surface2); color: var(--text); }
-.nav-item.active { background: rgba(99,102,241,0.15); color: var(--primary); }
+.nav-item.active { background: rgba(99,102,241,0.15); color: #a5b4fc; }
 .nav-item svg { flex-shrink: 0; }
 
 .sidebar-footer {
